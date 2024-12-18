@@ -258,7 +258,7 @@ SELINUX=enforcing #Activa completamente las políticas de seguridad de SELinux e
 SELINUXTYPE=default
 ```
     
-![alt text](https://github.com/IES-Rafael-Alberti/GRUPO_3/tree/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/6.png)
+![alt text](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/6.png)
 
 - Una vez acabado ya podremos reiniciar el sistema. 
 
