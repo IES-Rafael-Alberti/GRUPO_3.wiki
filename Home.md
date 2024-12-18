@@ -73,7 +73,8 @@ Para eliminar un paquete usaremos el comando:
 ```bash
 sudo apt purge nombre_paquete
 ```
-![alt text](<img_linux/apt pruge.png>)
+![apt purge](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/apt%20pruge.png)
+
 Con esto habríamos borrado el paquete y sus archvios de configuración. Además existe la opción de borrar las dependencias que estaban asociadas a este paquete con el siguiente comand.
 ```bash
 sudo apt autoremove
