@@ -1,6 +1,7 @@
 # Bastionado de redes y sistemas
 
-## Proyecto 3: Limpieza y aislamiento
+
+## Limpieza y aislamiento de ubuntu server
 
 ### Manual de bastionado para proteger el kernel en Ubuntu Server
 
