@@ -122,23 +122,6 @@ El kernel de Linux puede ser configurado para evitar accesos innecesarios y limi
    sudo sysctl -p
    ```
 
-<<<<<<< HEAD
-### **5. Protocolos de red innecesarios**
-Ahora modificaremos el archivo `/etc/sysctl.conf`. Este archivo de configuración permite modificar parámetros del kernel en tiempo de ejecución sin necesidad de recompilar el kernel1. 
-=======
-   ![](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/1.png)
----
->>>>>>> 5b583a04ca26a0aad4efb3c267a81cf704f7ad62
-
-- Deshabilitar el reenvío de paquetes IP (si no es necesario):
-
-<<<<<<< HEAD
- ```bash
-   net.ipv4.ip_forward = 0
-   net.ipv6.conf.all.forwarding = 0
-=======
-Los servicios que no son esenciales deben ser deshabilitados para minimizar el riesgo de ataques.
-
 1. **Lista de servicios activos**  
    Verifica los servicios en ejecución:  
    ```bash
