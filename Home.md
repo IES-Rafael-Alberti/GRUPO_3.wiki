@@ -79,7 +79,8 @@ Con esto habríamos borrado el paquete y sus archvios de configuración. Además
 ```bash
 sudo apt autoremove
 ```
-![alt text](<img_linux/apt auotremove.png>)
+![apt autoremove](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/apt%20auotremove.png)
+
 
 
 ### **4. Endurecimiento del kernel**
@@ -125,7 +126,7 @@ El kernel de Linux puede ser configurado para evitar accesos innecesarios y limi
 ### **5. Protocolos de red innecesarios**
 Ahora modificaremos el archivo `/etc/sysctl.conf`. Este archivo de configuración permite modificar parámetros del kernel en tiempo de ejecución sin necesidad de recompilar el kernel1. 
 =======
-   ![](img_linux/1.png)
+   ![](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/1.png)
 ---
 >>>>>>> 5b583a04ca26a0aad4efb3c267a81cf704f7ad62
 
@@ -201,8 +202,8 @@ Los servicios que no son esenciales deben ser deshabilitados para minimizar el r
    sudo aa-enforce /etc/apparmor.d/usr.sbin.nginx
    ```
 
-   ![](img_linux/2.png)
-   ![](img_linux/3.png)
+   ![](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/2.png)
+   ![](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/3.png)
 ---
 
 ### **5. Actualización del sistema**
@@ -258,13 +259,13 @@ Para activar SELinux deberemos seguri los siguientes pasos:
 ```bash
    sudo apt install policycoreutils selinux-basics selinux-utils -y
 ```
-![alt text](img_linux/4.png)
+![Instalación de SELinux](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/4.png)
 
 - Una vez descargado los paquetes activaremos SELinux
 ```bash
    sudo selinux-activate
 ```
-![alt text](img_linux/5.png)
+![alt text](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/5.png)
 
 - Editar configuración de SELinux en el archivo `/etc/selinux/config` donde tendremos que configurar los siguientes parametros:
 
@@ -286,7 +287,7 @@ AppArmor es un sistema de control de acceso obligatorio (MAC) para Linux que pro
    sudo apt install apparmor apparmor-utils -y
 ```
 
-![alt text](img_linux/2.png)
+![alt text](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/2.png)
 
 - Activaremos AppArmor
 
@@ -294,7 +295,7 @@ AppArmor es un sistema de control de acceso obligatorio (MAC) para Linux que pro
    sudo systemctl enable apparmor
 ```
 
-![alt text](img_linux/3.png)
+![alt text](https://github.com/IES-Rafael-Alberti/GRUPO_3/raw/main/Bastionados%20de%20redes%20y%20sistemas/Proyecto%203/img_linux/3.png)
 
 Podremos hacer archivos de configuración como por ejemplo para apache:
 
